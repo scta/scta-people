@@ -2583,8 +2583,8 @@
           </person>
           <person xml:id="per-mldc0q">
             <persName xml:lang="en">Francisco de Vitoria</persName>
+            <note type="order">Dominican</note>
             <note type="wikidata-id">Q312384</note>
-            <!-- Dominican -->
           </person>
         </listPerson>
         <listPerson type="Other">
