@@ -2581,6 +2581,11 @@
             <persName xml:lang="en">Antony Hickey</persName>
             <note type="wikidata-id">Q4777211</note>
           </person>
+          <person xml:id="per-mldc0q">
+            <persName xml:lang="en">Francisco de Vitoria</persName>
+            <note type="wikidata-id">Q312384</note>
+            <!-- Dominican -->
+          </person>
         </listPerson>
         <listPerson type="Other">
           <person xml:id="per-vnv4a4">
