@@ -2586,6 +2586,11 @@
             <note type="order">Dominican</note>
             <note type="wikidata-id">Q312384</note>
           </person>
+          <person xml:id="per-aufuoz">
+            <persName xml:lang="en">Thomas Stapleton</persName>
+            <note type="wikidata-id">Q1124636</note>
+            <!-- Catholic controversialist, Louvain; wrote Auctoritatis ecclesiasticae defensio against William Whitaker -->
+          </person>
         </listPerson>
         <listPerson type="Other">
           <person xml:id="per-vnv4a4">
